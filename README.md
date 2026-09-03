@@ -26,10 +26,15 @@
 ---
 
 ## 🧑‍💻 About Me
-Hello, I'm **Abd almlk**, an experienced web developer passionate about designing stylish and dynamic websites.  
-With five years of experience, I specialize in UI and server development using **HTML, CSS, JavaScript**, and frameworks like **Angular** and **React**.  
-I excel at **user-centric design** and **performance optimization**.
 
+I’m **Abd almlk**, a **Software Application Developer** with 5+ years of experience transforming ideas into polished, high-performance digital products.
+
+I focus on crafting **modern, scalable, and intuitive applications**, where clean architecture, refined UI/UX, performance, and usability work together seamlessly.
+
+From concept to implementation, I enjoy turning complex ideas into **simple, elegant, and meaningful experiences** through thoughtful engineering and creative problem-solving.
+
+> **Code is the foundation.  
+> Experience is the product.**
 
 
 
