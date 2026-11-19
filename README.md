@@ -19,7 +19,6 @@
 [![1771862341132.png](https://i.postimg.cc/Y983j56P/1771862341132.png)](https://postimg.cc/344pcbbj)
 
 <!-- عبارة الترحيب -->
-<h3 align="center">👋 Welcome, World!</h3>
 
 
 
