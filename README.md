@@ -12,8 +12,10 @@
 
 ## Connect
 
-- [Facebook](https://www.facebook.com/abd.almalk.304266)
-- [X](https://x.com/Almlk_1996)
+- [Facebook](https://www.facebook.com/share/1ASgetd77i/)
+- [X](https://x.com/Almlk_1996?s=20)
+- [Instagram](https://www.instagram.com/abdo_040?igsh=eWhlZHFpbmFtbnhj)
+- [Bluesky](https://bsky.app/profile/abdalmlk1996.bsky.social)
 - [Email](mailto:abdolmlk@proton.me)
 
 ## Support
