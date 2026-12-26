@@ -1,21 +1,11 @@
 # Security Policy
 
-## Supported Versions
+## Scope
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+This repository contains the files for the ALMLK1996 GitHub profile, including its README and visual assets. It is not a software release repository.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+If you find a security issue in this repository, use GitHub’s [private vulnerability reporting](https://github.com/ALMLK1996/ALMLK1996/security) and select **Report a vulnerability**. Include a clear description and, if applicable, steps to reproduce. Avoid sharing sensitive details in public issues.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+For issues in another project, refer to that project’s security policy.
