@@ -2,6 +2,8 @@
 
 ![Animated lights](lights.gif)
 
+<p align="center"><img src="assets/flag.gif" alt="Flag" width="768"></p>
+
 > Open Source Advocate · Software Developer · Tech Explorer
 >
 > Building the future with code, curiosity, and digital freedom.
