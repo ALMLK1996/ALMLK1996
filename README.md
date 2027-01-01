@@ -25,7 +25,7 @@
 ## Find me around the web
 
 <p align="center">
-  <a href="https://github.com/ALMLK1996"><img src="https://readmecodegen.vercel.app/api/social-icon?name=github&amp;size=32" alt="GitHub" width="32" height="32"></a>
+  <a href="https://github.com/ALMLK1996"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readmecodegen.vercel.app/api/social-icon?name=github&amp;size=32&amp;color=ffffff"><img src="https://readmecodegen.vercel.app/api/social-icon?name=github&amp;size=32" alt="GitHub" width="32" height="32"></picture></a>
   <a href="https://x.com/Almlk_1996?s=20"><img src="https://readmecodegen.vercel.app/api/social-icon?name=twitter&amp;size=32" alt="X (Twitter)" width="32" height="32"></a>
   <a href="https://www.facebook.com/share/1ASgetd77/i"><img src="https://readmecodegen.vercel.app/api/social-icon?name=facebook&amp;size=32" alt="Facebook" width="32" height="32"></a>
   <a href="https://www.instagram.com/abdo_040?igsh=eWhlZHFpbmFtbnhj"><img src="https://readmecodegen.vercel.app/api/social-icon?name=instagram&amp;size=32" alt="Instagram" width="32" height="32"></a>
