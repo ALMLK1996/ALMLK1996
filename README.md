@@ -40,7 +40,7 @@ From concept to implementation, I enjoy turning complex ideas into **simple, ele
 
 
 <p align="center">
-  <img src="https://i.postimg.cc/FHK4bJBc/Almlk.gif" width="768">
+  <img src="assets/flag.gif" alt="Flag" width="768">
 </p>
 
 
