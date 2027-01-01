@@ -25,10 +25,16 @@
 ## Find me around the web
 
 <p align="center">
-  <a href="https://www.facebook.com/share/1ASgetd77i/">Facebook</a> ·
-  <a href="https://x.com/Almlk_1996?s=20">X</a> ·
-  <a href="https://www.instagram.com/abdo_040?igsh=eWhlZHFpbmFtbnhj">Instagram</a> ·
-  <a href="https://bsky.app/profile/abdalmlk1996.bsky.social">Bluesky</a>
+  <a href="https://github.com/ALMLK1996"><img src="https://readmecodegen.vercel.app/api/social-icon?name=github&amp;size=32" alt="GitHub" width="32" height="32"></a>
+  <a href="https://x.com/Almlk_1996?s=20"><img src="https://readmecodegen.vercel.app/api/social-icon?name=twitter&amp;size=32" alt="X (Twitter)" width="32" height="32"></a>
+  <a href="https://www.facebook.com/share/1ASgetd77/i"><img src="https://readmecodegen.vercel.app/api/social-icon?name=facebook&amp;size=32" alt="Facebook" width="32" height="32"></a>
+  <a href="https://www.instagram.com/abdo_040?igsh=eWhlZHFpbmFtbnhj"><img src="https://readmecodegen.vercel.app/api/social-icon?name=instagram&amp;size=32" alt="Instagram" width="32" height="32"></a>
+  <a href="https://buymeacoffee.com/abdoxxxx19q"><img src="https://readmecodegen.vercel.app/api/social-icon?name=buymeacoffee&amp;size=32" alt="Buy Me a Coffee" width="32" height="32"></a>
+  <a href="https://ko-fi.com/jsnsjdnj24375"><img src="https://readmecodegen.vercel.app/api/social-icon?name=kofi&amp;size=32" alt="Ko-fi" width="32" height="32"></a>
+  <a href="https://bsky.app/profile/abdalmlk1996.bsky.social"><img src="https://readmecodegen.vercel.app/api/social-icon?name=bluesky&amp;size=32" alt="Bluesky" width="32" height="32"></a>
+  <a href="https://m.twitch.tv/almlk_1996/about"><img src="https://readmecodegen.vercel.app/api/social-icon?name=twitch&amp;size=32" alt="Twitch" width="32" height="32"></a>
+  <a href="https://www.linkedin.com/in/abdulkerım-abdulhannan-7131b1386?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"><img src="https://readmecodegen.vercel.app/api/social-icon?name=linkedin&amp;size=32" alt="LinkedIn" width="32" height="32"></a>
+  <a href="https://orcid.org/0009-0005-5582-2145"><img src="https://readmecodegen.vercel.app/api/social-icon?name=orcid&amp;size=32" alt="ORCID" width="32" height="32"></a>
 </p>
 
 ## Support
