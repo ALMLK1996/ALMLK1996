@@ -64,6 +64,9 @@ From concept to implementation, I enjoy turning complex ideas into **simple, ele
   <a href="https://ko-fi.com/jsnsjdnj24375" target="_blank">
     <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/>
   </a>
+  <a href="https://github.com/sponsors/ALMLK1996" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"/>
+  </a>
   <a href="https://bsky.app/profile/abdalmlk1996.bsky.social" target="_blank">
     <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky"/>
   </a>
